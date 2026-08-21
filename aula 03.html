@@ -1,0 +1,1643 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechIndustry 4.0 | Soluções para Indústria 4.0</title>
+
+    <style>
+
+        /* =========================
+           CONFIGURAÇÕES GERAIS
+        ========================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f8f5fb;
+            color: #202044;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        header {
+            min-height: 180px;
+            background: linear-gradient(
+                135deg,
+                #8e0e68,
+                #c21887,
+                #7415a3,
+                #46136f
+            );
+
+            color: white;
+            position: relative;
+            overflow: hidden;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 30px 7%;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            border: 2px solid rgba(255,255,255,0.15);
+            border-radius: 50%;
+            right: -100px;
+            top: -180px;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 2px;
+            background: #18264d;
+            bottom: 20px;
+            right: 5%;
+            box-shadow:
+                -100px 15px 0 #18264d,
+                -220px -8px 0 rgba(24,38,77,0.7);
+        }
+
+        .logo {
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo h1 {
+            font-size: 36px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .logo h1 span {
+            color: #ff72c9;
+        }
+
+        .logo p {
+            margin-top: 5px;
+            font-size: 14px;
+            color: #f7dff1;
+            letter-spacing: 2px;
+        }
+
+        .header-info {
+            position: relative;
+            z-index: 2;
+            text-align: right;
+        }
+
+        .header-info strong {
+            display: block;
+            font-size: 18px;
+        }
+
+        .header-info span {
+            font-size: 13px;
+            color: #e9c9e3;
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================== */
+
+        nav {
+            background: #ffffff;
+            border-bottom: 3px solid #c21887;
+            box-shadow: 0 3px 15px rgba(50, 20, 70, 0.12);
+
+            padding: 0 7%;
+        }
+
+        nav ul {
+            list-style: none;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            gap: 5px;
+        }
+
+        nav li {
+            position: relative;
+        }
+
+        nav a {
+            display: block;
+            padding: 18px 22px;
+
+            color: #25234b;
+            font-weight: bold;
+            font-size: 14px;
+
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c21887;
+            background: #fcebf7;
+        }
+
+        .nav-destaque {
+            background: #7415a3;
+            color: white !important;
+            border-radius: 5px;
+            margin: 7px 0;
+        }
+
+        .nav-destaque:hover {
+            background: #c21887 !important;
+            color: white !important;
+        }
+
+
+        /* =========================
+           CONTAINER PRINCIPAL
+        ========================== */
+
+        .container {
+            width: 86%;
+            max-width: 1400px;
+            margin: 30px auto;
+
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 300px;
+            gap: 28px;
+        }
+
+
+        /* =========================
+           MAIN
+        ========================== */
+
+        main {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+
+            box-shadow: 0 5px 25px rgba(54, 23, 76, 0.08);
+            border: 1px solid #eee2f3;
+        }
+
+        .titulo-secao {
+            margin-bottom: 25px;
+        }
+
+        .titulo-secao .tag {
+            color: #c21887;
+            text-transform: uppercase;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .titulo-secao h2 {
+            font-size: 32px;
+            color: #35105b;
+            margin: 5px 0;
+        }
+
+        .titulo-secao p {
+            color: #69647b;
+            max-width: 700px;
+        }
+
+
+        /* =========================
+           BANNER
+        ========================== */
+
+        .banner {
+            min-height: 260px;
+
+            border-radius: 12px;
+
+            padding: 40px;
+
+            margin-bottom: 35px;
+
+            background:
+                linear-gradient(
+                    110deg,
+                    rgba(61, 10, 87, 0.98),
+                    rgba(152, 17, 117, 0.92)
+                );
+
+            color: white;
+
+            position: relative;
+            overflow: hidden;
+
+            display: flex;
+            align-items: center;
+        }
+
+        .banner::before {
+            content: "";
+            position: absolute;
+
+            width: 280px;
+            height: 280px;
+
+            border: 2px solid rgba(255,255,255,0.15);
+            border-radius: 50%;
+
+            right: -60px;
+            top: -80px;
+        }
+
+        .banner::after {
+            content: "4.0";
+
+            position: absolute;
+
+            right: 50px;
+            bottom: 5px;
+
+            font-size: 110px;
+            font-weight: bold;
+
+            color: rgba(255,255,255,0.07);
+        }
+
+        .banner-content {
+            max-width: 650px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .banner h2 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            color: #f5dff1;
+            margin-bottom: 22px;
+        }
+
+        .btn-banner {
+            display: inline-block;
+
+            background: #ff4fb9;
+            color: white;
+
+            padding: 12px 25px;
+
+            border-radius: 6px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .btn-banner:hover {
+            background: #ff7bca;
+            transform: translateY(-2px);
+        }
+
+
+        /* =========================
+           LINHA AZUL MARINHO
+        ========================== */
+
+        .linha-tech {
+            height: 3px;
+            background: #18264d;
+            margin: 25px 0;
+            position: relative;
+        }
+
+        .linha-tech::after {
+            content: "";
+            display: block;
+
+            width: 80px;
+            height: 3px;
+
+            background: #e21a93;
+
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+
+        /* =========================
+           PRODUTOS
+        ========================== */
+
+        .produtos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .produto {
+            border: 1px solid #eadff0;
+            border-radius: 10px;
+            overflow: hidden;
+            background: white;
+
+            transition: 0.3s;
+
+            position: relative;
+        }
+
+        .produto:hover {
+            transform: translateY(-6px);
+
+            box-shadow:
+                0 12px 30px rgba(90, 18, 110, 0.15);
+
+            border-color: #c21887;
+        }
+
+        .produto-img {
+            height: 150px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #f9d7ed,
+                    #ead9f8
+                );
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 55px;
+
+            color: #7415a3;
+
+            border-bottom: 1px solid #eee0f2;
+        }
+
+        .produto-info {
+            padding: 18px;
+        }
+
+        .produto-info small {
+            color: #c21887;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+
+        .produto-info h3 {
+            margin: 5px 0;
+
+            font-size: 18px;
+            color: #32104e;
+        }
+
+        .produto-info p {
+            color: #777080;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .preco {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .valor {
+            color: #c21887;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .btn-comprar {
+            border: none;
+
+            background: #7415a3;
+            color: white;
+
+            padding: 9px 14px;
+
+            border-radius: 5px;
+
+            cursor: pointer;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .btn-comprar:hover {
+            background: #c21887;
+        }
+
+
+        /* =========================
+           SECTION
+        ========================== */
+
+        section {
+            margin-top: 35px;
+        }
+
+        section h2 {
+            color: #35105b;
+            margin-bottom: 15px;
+        }
+
+        .beneficios {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .beneficio {
+            padding: 20px;
+
+            background: #faf5fc;
+
+            border-left: 4px solid #c21887;
+
+            border-radius: 5px;
+        }
+
+        .beneficio strong {
+            display: block;
+            color: #47106b;
+            margin-bottom: 5px;
+        }
+
+        .beneficio p {
+            color: #716b7b;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           SIDEBAR
+        ========================== */
+
+        aside {
+            background: white;
+
+            border-radius: 12px;
+
+            padding: 22px;
+
+            height: fit-content;
+
+            box-shadow:
+                0 5px 25px rgba(54, 23, 76, 0.08);
+
+            border: 1px solid #eee2f3;
+
+            position: sticky;
+            top: 20px;
+        }
+
+        aside h2 {
+            font-size: 21px;
+            color: #35105b;
+            margin-bottom: 18px;
+        }
+
+        .categoria {
+            list-style: none;
+        }
+
+        .categoria li {
+            border-bottom: 1px solid #eee7f1;
+        }
+
+        .categoria a {
+            display: flex;
+            justify-content: space-between;
+
+            padding: 13px 5px;
+
+            color: #4c4657;
+
+            font-size: 14px;
+
+            transition: 0.3s;
+        }
+
+        .categoria a:hover {
+            color: #c21887;
+            padding-left: 10px;
+        }
+
+        .numero {
+            background: #f4e4f5;
+            color: #7415a3;
+
+            padding: 2px 7px;
+
+            border-radius: 10px;
+
+            font-size: 11px;
+        }
+
+
+        /* =========================
+           SIDEBAR PROMO
+        ========================== */
+
+        .promocao {
+            margin-top: 25px;
+
+            padding: 20px;
+
+            border-radius: 8px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #5b0b73,
+                    #c21887
+                );
+
+            color: white;
+        }
+
+        .promocao span {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .promocao h3 {
+            margin: 8px 0;
+        }
+
+        .promocao p {
+            color: #f8ddec;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .btn-side {
+            display: inline-block;
+
+            padding: 8px 13px;
+
+            background: white;
+            color: #7415a3;
+
+            border-radius: 5px;
+
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           NEWSLETTER
+        ========================== */
+
+        .newsletter {
+            margin-top: 35px;
+
+            background: #18264d;
+
+            color: white;
+
+            padding: 30px;
+
+            border-radius: 10px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            gap: 20px;
+        }
+
+        .newsletter h2 {
+            color: white;
+            margin-bottom: 5px;
+        }
+
+        .newsletter p {
+            color: #cdd2e4;
+            font-size: 13px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            min-width: 400px;
+        }
+
+        .newsletter input {
+            flex: 1;
+
+            border: none;
+            outline: none;
+
+            padding: 13px;
+
+            border-radius: 5px 0 0 5px;
+        }
+
+        .newsletter button {
+            border: none;
+
+            background: #c21887;
+            color: white;
+
+            padding: 0 20px;
+
+            border-radius: 0 5px 5px 0;
+
+            cursor: pointer;
+
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer {
+            margin-top: 50px;
+
+            background: #35104e;
+
+            color: white;
+
+            border-top: 5px solid #c21887;
+        }
+
+        .footer-content {
+            width: 86%;
+            max-width: 1400px;
+
+            margin: auto;
+
+            padding: 40px 0;
+
+            display: grid;
+
+            grid-template-columns:
+                2fr
+                1fr
+                1fr
+                1fr;
+
+            gap: 40px;
+        }
+
+        footer h3 {
+            margin-bottom: 12px;
+            color: #ff6bc3;
+        }
+
+        footer p,
+        footer li {
+            color: #d6c9dc;
+            font-size: 13px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin-bottom: 8px;
+        }
+
+        footer a:hover {
+            color: #ff6bc3;
+        }
+
+        .footer-bottom {
+            background: #18264d;
+
+            text-align: center;
+
+            padding: 15px;
+
+            color: #bfc6dc;
+
+            font-size: 12px;
+        }
+
+
+        /* =========================
+           RESPONSIVIDADE
+        ========================== */
+
+        @media (max-width: 1000px) {
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            aside {
+                position: static;
+            }
+
+            .produtos {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .beneficios {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .header-info {
+                text-align: left;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+            }
+
+            nav a {
+                padding: 12px 10px;
+                font-size: 12px;
+            }
+
+            .container {
+                width: 94%;
+                margin-top: 15px;
+            }
+
+            main {
+                padding: 18px;
+            }
+
+            .banner {
+                padding: 25px;
+            }
+
+            .banner h2 {
+                font-size: 28px;
+            }
+
+            .produtos {
+                grid-template-columns: 1fr;
+            }
+
+            .newsletter {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .newsletter-form {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <div class="logo">
+
+            <h1>
+                Tech<span>Industry</span>
+            </h1>
+
+            <p>TECNOLOGIA • AUTOMAÇÃO • INDÚSTRIA 4.0</p>
+
+        </div>
+
+
+        <div class="header-info">
+
+            <strong>🚀 Indústria mais inteligente</strong>
+
+            <span>
+                Soluções tecnológicas para transformar sua produção
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+
+    <nav>
+
+        <ul>
+
+            <li>
+                <a href="#inicio">Início</a>
+            </li>
+
+            <li>
+                <a href="#produtos">Produtos</a>
+            </li>
+
+            <li>
+                <a href="#solucoes">Soluções</a>
+            </li>
+
+            <li>
+                <a href="#beneficios">Benefícios</a>
+            </li>
+
+            <li>
+                <a href="#contato">Contato</a>
+            </li>
+
+            <li>
+                <a href="#produtos" class="nav-destaque">
+                    Ver Produtos
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- =========================
+         MAIN + SIDEBAR
+    ========================== -->
+
+    <div class="container">
+
+
+        <!-- =========================
+             MAIN CONTENT AREA
+        ========================== -->
+
+        <main id="inicio">
+
+
+            <!-- BANNER -->
+
+            <div class="banner">
+
+                <div class="banner-content">
+
+                    <div class="tag">
+                        TECNOLOGIA PARA O FUTURO
+                    </div>
+
+                    <h2>
+                        Sua indústria pronta para a era 4.0
+                    </h2>
+
+                    <p>
+                        Encontre sensores inteligentes, sistemas de automação,
+                        dispositivos IoT e tecnologias desenvolvidas para
+                        aumentar a produtividade e modernizar sua indústria.
+                    </p>
+
+                    <a href="#produtos" class="btn-banner">
+                        Explorar produtos →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- TÍTULO -->
+
+            <div class="titulo-secao">
+
+                <span class="tag">
+                    Nossa loja
+                </span>
+
+                <h2>
+                    Produtos para Indústria 4.0
+                </h2>
+
+                <p>
+                    Tecnologias inteligentes para automação, monitoramento,
+                    conectividade e otimização dos processos industriais.
+                </p>
+
+            </div>
+
+
+            <div class="linha-tech"></div>
+
+
+            <!-- PRODUTOS -->
+
+            <section id="produtos">
+
+                <div class="produtos">
+
+
+                    <!-- PRODUTO 1 -->
+
+                    <article class="produto">
+
+                        <div class="produto-img">
+                            ⚙️
+                        </div>
+
+                        <div class="produto-info">
+
+                            <small>Automação</small>
+
+                            <h3>
+                                Controlador Industrial IoT
+                            </h3>
+
+                            <p>
+                                Controle equipamentos e máquinas
+                                remotamente através da Internet.
+                            </p>
+
+                            <div class="preco">
+
+                                <span class="valor">
+                                    R$ 899,90
+                                </span>
+
+                                <button
+                                    class="btn-comprar"
+                                    onclick="comprar('Controlador Industrial IoT')">
+                                    Comprar
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 2 -->
+
+                    <article class="produto">
+
+                        <div class="produto-img">
+                            📡
+                        </div>
+
+                        <div class="produto-info">
+
+                            <small>IoT</small>
+
+                            <h3>
+                                Sensor Inteligente IoT
+                            </h3>
+
+                            <p>
+                                Monitore temperatura, pressão e
+                                condições do ambiente industrial.
+                            </p>
+
+                            <div class="preco">
+
+                                <span class="valor">
+                                    R$ 459,90
+                                </span>
+
+                                <button
+                                    class="btn-comprar"
+                                    onclick="comprar('Sensor Inteligente IoT')">
+                                    Comprar
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 3 -->
+
+                    <article class="produto">
+
+                        <div class="produto-img">
+                            🤖
+                        </div>
+
+                        <div class="produto-info">
+
+                            <small>Robótica</small>
+
+                            <h3>
+                                Kit Robótico Industrial
+                            </h3>
+
+                            <p>
+                                Kit para automação de tarefas e
+                                processos industriais.
+                            </p>
+
+                            <div class="preco">
+
+                                <span class="valor">
+                                    R$ 2.499,90
+                                </span>
+
+                                <button
+                                    class="btn-comprar"
+                                    onclick="comprar('Kit Robótico Industrial')">
+                                    Comprar
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 4 -->
+
+                    <article class="produto">
+
+                        <div class="produto-img">
+                            🖥️
+                        </div>
+
+                        <div class="produto-info">
+
+                            <small>Monitoramento</small>
+
+                            <h3>
+                                Painel HMI Industrial
+                            </h3>
+
+                            <p>
+                                Interface inteligente para monitorar
+                                máquinas e processos em tempo real.
+                            </p>
+
+                            <div class="preco">
+
+                                <span class="valor">
+                                    R$ 1.799,90
+                                </span>
+
+                                <button
+                                    class="btn-comprar"
+                                    onclick="comprar('Painel HMI Industrial')">
+                                    Comprar
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 5 -->
+
+                    <article class="produto">
+
+                        <div class="produto-img">
+                            🔌
+                        </div>
+
+                        <div class="produto-info">
+
+                            <small>Conectividade</small>
+
+                            <h3>
+                                Gateway Industrial
+                            </h3>
+
+                            <p>
+                                Conecte equipamentos antigos aos
+                                sistemas modernos de IoT.
+                            </p>
+
+                            <div class="preco">
+
+                                <span class="valor">
+                                    R$ 729,90
+                                </span>
+
+                                <button
+                                    class="btn-comprar"
+                                    onclick="comprar('Gateway Industrial')">
+                                    Comprar
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 6 -->
+
+                    <article class="produto">
+
+                        <div class="produto-img">
+                            📊
+                        </div>
+
+                        <div class="produto-info">
+
+                            <small>Dados</small>
+
+                            <h3>
+                                Sistema de Gestão Industrial
+                            </h3>
+
+                            <p>
+                                Acompanhe indicadores e dados da
+                                produção em uma única plataforma.
+                            </p>
+
+                            <div class="preco">
+
+                                <span class="valor">
+                                    R$ 1.299,90
+                                </span>
+
+                                <button
+                                    class="btn-comprar"
+                                    onclick="comprar('Sistema de Gestão Industrial')">
+                                    Comprar
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- BENEFÍCIOS -->
+
+            <section id="beneficios">
+
+                <h2>
+                    Por que investir em Indústria 4.0?
+                </h2>
+
+                <div class="beneficios">
+
+                    <div class="beneficio">
+
+                        <strong>
+                            ⚡ Maior produtividade
+                        </strong>
+
+                        <p>
+                            Automatize tarefas e aumente a eficiência
+                            dos processos produtivos.
+                        </p>
+
+                    </div>
+
+
+                    <div class="beneficio">
+
+                        <strong>
+                            📈 Decisões baseadas em dados
+                        </strong>
+
+                        <p>
+                            Utilize dados em tempo real para tomar
+                            decisões mais rápidas e precisas.
+                        </p>
+
+                    </div>
+
+
+                    <div class="beneficio">
+
+                        <strong>
+                            🔒 Mais segurança
+                        </strong>
+
+                        <p>
+                            Monitore máquinas e processos para reduzir
+                            falhas e riscos operacionais.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- SOLUÇÕES -->
+
+            <section id="solucoes">
+
+                <h2>
+                    Soluções inteligentes para sua empresa
+                </h2>
+
+                <p>
+                    A Indústria 4.0 conecta máquinas, sensores, sistemas
+                    e pessoas. Nossa plataforma oferece produtos para
+                    automação, Internet das Coisas, robótica, análise
+                    de dados e monitoramento industrial.
+                </p>
+
+                <div class="linha-tech"></div>
+
+            </section>
+
+
+            <!-- NEWSLETTER -->
+
+            <div class="newsletter">
+
+                <div>
+
+                    <h2>
+                        Receba novidades da Indústria 4.0
+                    </h2>
+
+                    <p>
+                        Cadastre seu e-mail e receba ofertas,
+                        lançamentos e novidades tecnológicas.
+                    </p>
+
+                </div>
+
+
+                <form
+                    class="newsletter-form"
+                    onsubmit="assinar(event)">
+
+                    <input
+                        type="email"
+                        placeholder="Seu melhor e-mail"
+                        required>
+
+                    <button type="submit">
+                        Assinar
+                    </button>
+
+                </form>
+
+            </div>
+
+
+        </main>
+
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside>
+
+            <h2>
+                Categorias
+            </h2>
+
+
+            <ul class="categoria">
+
+                <li>
+                    <a href="#produtos">
+                        Automação
+                        <span class="numero">18</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#produtos">
+                        Internet das Coisas
+                        <span class="numero">24</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#produtos">
+                        Robótica
+                        <span class="numero">12</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#produtos">
+                        Sensores
+                        <span class="numero">31</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#produtos">
+                        Sistemas HMI
+                        <span class="numero">15</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#produtos">
+                        Monitoramento
+                        <span class="numero">20</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#produtos">
+                        Segurança Industrial
+                        <span class="numero">9</span>
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <!-- PROMOÇÃO -->
+
+            <div class="promocao">
+
+                <span>
+                    Oferta especial
+                </span>
+
+                <h3>
+                    Kit Automação 4.0
+                </h3>
+
+                <p>
+                    Monte sua solução industrial com sensores,
+                    controlador e gateway.
+                </p>
+
+                <a
+                    href="#produtos"
+                    class="btn-side">
+                    Ver oferta
+                </a>
+
+            </div>
+
+
+            <!-- CONTATO -->
+
+            <div id="contato" style="margin-top: 25px;">
+
+                <h2>
+                    Atendimento
+                </h2>
+
+                <p style="font-size: 13px; color: #777080;">
+                    Precisa de ajuda para escolher uma
+                    solução para sua indústria?
+                </p>
+
+                <br>
+
+                <strong style="color: #c21887;">
+                    📞 (11) 4000-2026
+                </strong>
+
+                <br>
+
+                <span style="font-size: 12px; color: #777080;">
+                    Segunda a sexta, 8h às 18h
+                </span>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-content">
+
+
+            <div>
+
+                <h3>
+                    TechIndustry 4.0
+                </h3>
+
+                <p>
+                    Soluções tecnológicas para empresas que
+                    desejam entrar na nova era da indústria.
+                </p>
+
+                <br>
+
+                <p>
+                    Automação • IoT • Robótica • Dados
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Loja
+                </h3>
+
+                <ul>
+
+                    <li>
+                        <a href="#produtos">
+                            Produtos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#produtos">
+                            Ofertas
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#produtos">
+                            Lançamentos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contato">
+                            Atendimento
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Empresa
+                </h3>
+
+                <ul>
+
+                    <li>
+                        <a href="#solucoes">
+                            Sobre nós
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#beneficios">
+                            Indústria 4.0
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contato">
+                            Contato
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Atendimento
+                </h3>
+
+                <ul>
+
+                    <li>
+                        📞 (11) 4000-2026
+                    </li>
+
+                    <li>
+                        ✉ contato@techindustry.com
+                    </li>
+
+                    <li>
+                        📍 São Paulo - SP
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            © 2026 TechIndustry 4.0 — Todos os direitos reservados.
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+        function comprar(produto) {
+
+            alert(
+                "Produto selecionado: " +
+                produto +
+                "\n\nEm um sistema real, aqui seria aberto o carrinho de compras."
+            );
+
+        }
+
+
+        function assinar(event) {
+
+            event.preventDefault();
+
+            alert(
+                "Cadastro realizado com sucesso!\n\n" +
+                "Você receberá nossas novidades sobre Indústria 4.0."
+            );
+
+        }
+
+    </script>
+
+
+</body>
+</html>
